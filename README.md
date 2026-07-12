@@ -1,16 +1,147 @@
-# React + Vite
+# 👨‍💼 Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Employee Management System** built using **React.js** and **Tailwind CSS**. This project was developed as part of my React learning journey to understand component-based architecture, state management, props, context API, and local storage.
 
-Currently, two official plugins are available:
+## 🚀 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The Employee Management System is a frontend application that simulates an employee task management platform. It provides separate dashboards for administrators and employees, allowing task management and progress tracking in a simple and user-friendly interface.
 
-## React Compiler
+The project uses **React Context API** for global state management and **Local Storage** to simulate data persistence without requiring a backend.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 👨‍💼 Admin Dashboard
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Secure Admin Login
+* View employee information
+* Assign new tasks to employees
+* Monitor task status
+* Track completed, active, new, and failed tasks
+
+### 👨‍💻 Employee Dashboard
+
+* Secure Employee Login
+* View assigned tasks
+* View task details
+* Track task progress
+* Separate sections for:
+
+  * New Tasks
+  * Active Tasks
+  * Completed Tasks
+  * Failed Tasks
+
+### 📊 Dashboard Statistics
+
+* Total New Tasks
+* Active Tasks
+* Completed Tasks
+* Failed Tasks
+
+### 💾 Local Storage
+
+* Stores employee and admin data
+* Persists login information
+* Simulates a simple database for learning purposes
+
+## 🛠️ Technologies Used
+
+* React.js
+* JavaScript (ES6+)
+* Tailwind CSS
+* React Context API
+* Local Storage
+* Vite
+
+## 📚 What I Learned
+
+This project helped me improve my understanding of:
+
+* React Components
+* JSX
+* Props
+* State Management (`useState`)
+* Side Effects (`useEffect`)
+* Context API
+* Conditional Rendering
+* Component Communication
+* Local Storage
+* React Project Structure
+* Responsive UI Design
+
+## 📂 Project Structure
+
+```text
+employee-management-system/
+│── public/
+│── src/
+│   ├── component/
+│   │   ├── Auth/
+│   │   ├── Dashboard/
+│   │   ├── Tasklist/
+│   │   ├── other/
+│   ├── context/
+│   ├── util/
+│   ├── App.jsx
+│   ├── main.jsx
+│── package.json
+│── README.md
+```
+
+## 🔐 Demo Credentials
+
+### Admin
+
+```text
+Email: admin@example.com
+Password: 123
+```
+
+### Employee
+
+```text
+Email: e@e.com
+Password: 123
+```
+
+You can also use other employee credentials stored in the local storage data.
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/employee-management-system.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd employee-management-system
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Open in Browser
+
+Visit:
+
+```text
+http://localhost:5173
+```
+
+## 👨‍💻 Author
+
+**Arnav Tiwari**
+
+If you found this project helpful or interesting, feel free to ⭐ the repository and share your feedback. Contributions, suggestions, and improvements are always welcome!
